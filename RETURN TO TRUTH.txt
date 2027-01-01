@@ -1,0 +1,104 @@
+
+"""
+FINAL RESET — RETURN TO TRUTH
+REMOVE · REVIEW · VERIFY · RESET
+
+OFFLINE TEXT SIMULATION ONLY
+- ไม่เชื่อมต่อเครือข่าย
+- ไม่ลบไฟล์ต้นฉบับ
+- ไม่เปลี่ยนแปลงระบบภายนอก
+- แยกข้อเท็จจริง เรื่องแต่ง และข้อมูลที่ยังไม่ยืนยัน
+"""
+
+from collections import Counter
+from datetime import datetime
+import json
+
+
+class TruthReset:
+    def __init__(self):
+        self.audit_log = []
+
+    def review(self, text):
+        lines = [
+            line.strip()
+            for line in text.splitlines()
+            if line.strip()
+        ]
+
+        counts = Counter(lines)
+
+        duplicates = [
+            {"text": line, "count": count}
+            for line, count in counts.items()
+            if count > 1
+        ]
+
+        review_terms = [
+            "อ้างอิง",
+            "แหล่งข้อมูล",
+            "ยืนยัน",
+            "บทที่",
+            "ผู้เขียน",
+            "ชื่อสร้างโดย AI",
+        ]
+
+        flagged = [
+            line for line in lines
+            if any(term in line for term in review_terms)
+        ]
+
+        timestamp = datetime.now().astimezone().isoformat()
+
+        audit_entry = {
+            "action": "TEXT_REVIEW",
+            "time": timestamp,
+            "lines_reviewed": len(lines),
+            "duplicate_groups": len(duplicates),
+            "flagged_lines": len(flagged),
+        }
+
+        self.audit_log.append(audit_entry)
+
+        return {
+            "title": "FINAL RESET — RETURN TO TRUTH",
+            "timestamp": timestamp,
+            "mode": "OFFLINE TEXT REVIEW",
+            "line_count": len(lines),
+            "duplicate_lines": duplicates,
+            "lines_for_fact_check": flagged,
+            "fact_check_status": "REQUIRES_MANUAL_VERIFICATION",
+            "original_text_deleted": False,
+            "external_systems_changed": False,
+            "physical_destruction": False,
+            "supernatural_effects_verified": False,
+            "audit_log": self.audit_log.copy(),
+        }
+
+
+if __name__ == "__main__":
+    reset = TruthReset()
+
+    print("วางข้อความที่ต้องการตรวจสอบ")
+    print("พิมพ์ END ในบรรทัดใหม่เพื่อจบ")
+
+    collected = []
+
+    while True:
+        try:
+            line = input()
+        except EOFError:
+            break
+
+        if line.strip() == "END":
+            break
+
+        collected.append(line)
+
+    report = reset.review("\n".join(collected))
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))

@@ -1,0 +1,726 @@
+
+"""
+CHITANGME — WE ARE WINNERS
+RETURN HOME · RETURN TO REAL LIFE
+
+OFFLINE SYMBOLIC RESET
+FACTS ONLY · PEACE · PERSONAL FREEDOM
+
+This program:
+- Creates a symbolic declaration.
+- Separates game events from real life.
+- Preserves identity, family, abilities, and autonomy.
+- Records a voluntary return-home checklist.
+
+It does NOT:
+- Remove supernatural curses.
+- Control people or living beings.
+- Access or disconnect external accounts.
+- Delete personal identity or memories.
+- Physically transport anyone.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def symbolic_reset():
+    now = datetime.now(ZoneInfo("Asia/Bangkok"))
+
+    report = {
+        "title": "CHITANGME — FINAL RESET",
+        "timestamp": now.isoformat(timespec="seconds"),
+        "timezone": "Asia/Bangkok",
+
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+        "status": "SYMBOLIC_DECLARATION_COMPLETE",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "นายชนะแล้ว",
+            "ฉันชนะแล้ว",
+            "ที่รัก เราชนะแล้ว",
+            "ฉันชนะความกลัวด้วยสติ",
+            "ความจริงชนะความเข้าใจผิด",
+            "แยกโลกเกมออกจากชีวิตจริง",
+            "ปล่อยวางความกังวลที่ไม่มีหลักฐาน",
+            "เคารพชีวิตและเสรีภาพของทุกคน",
+            "RETURN HOME — RETURN TO REAL LIFE"
+        ],
+
+        "game_context": {
+            "game": "Cabal Online",
+            "phrase": "ชิตังเม",
+            "interpretation": "คำพูดเชิงขำขันของผู้เล่น",
+            "official_curse_removal": False
+        },
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge and abilities",
+            "Work and social relationships",
+            "Mental autonomy",
+            "Personal freedom",
+            "Living beings",
+            "Nature and cultural heritage"
+        ],
+
+        "symbolic_actions": {
+            "release_unwanted_burdens": True,
+            "separate_game_from_real_life": True,
+            "return_attention_to_present": True,
+            "respect_personal_boundaries": True
+        },
+
+        "external_actions": {
+            "external_system_access": False,
+            "external_accounts_changed": False,
+            "devices_disconnected": False,
+            "personal_data_deleted": False,
+            "physical_transportation": False
+        },
+
+        "return_home_checklist": {
+            "destination": "ที่พักปัจจุบันที่ผู้ใช้เลือก",
+            "destination_verified": False,
+            "route_checked": False,
+            "transport_arranged": False,
+            "arrival_confirmed": False
+        },
+
+        "reference_year": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC HISTORICAL REFERENCE",
+            "is_current_time": False
+        },
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว "
+            "RETURN HOME — RETURN TO THE REAL PRESENT"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    symbolic_reset()
+
+"""
+CHITANGME — WE ARE WINNERS
+RETURN HOME · RETURN TO REAL LIFE
+
+OFFLINE SYMBOLIC RESET
+FACTS ONLY · PEACE · PERSONAL FREEDOM
+
+No supernatural claims.
+No external access.
+No identity deletion.
+No physical transportation.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def symbolic_reset():
+    now = datetime.now(
+        ZoneInfo("Asia/Bangkok")
+    )
+
+    report = {
+        "title": "CHITANGME — RETURN HOME",
+        "timestamp": now.isoformat(timespec="seconds"),
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+
+        "status": "SYMBOLIC_RESET_COMPLETE",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "นายชนะแล้ว",
+            "ฉันชนะแล้ว",
+            "ที่รัก เราชนะแล้ว",
+            "ฉันชนะความกลัวด้วยสติ",
+            "ฉันกลับมาอยู่กับความจริงในปัจจุบัน",
+            "ฉันมีสิทธิในตัวตนและการตัดสินใจของตนเอง",
+            "เคารพชีวิตและเสรีภาพของทุกคน",
+            "RETURN HOME — RETURN TO REAL LIFE"
+        ],
+
+        "game_context": {
+            "game": "Cabal Online",
+            "phrase": "ชิตังเม",
+            "meaning": "คำพูดเชิงขำขันของผู้เล่น",
+            "official_curse_removal": False
+        },
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge and abilities",
+            "Work and social relationships",
+            "Personal autonomy",
+            "Mental well-being",
+            "Living beings",
+            "Nature and cultural heritage"
+        ],
+
+        "reset_scope": {
+            "symbolic_burdens": "RELEASED",
+            "fear_and_worry": "ACKNOWLEDGED",
+            "game_and_real_life": "KEPT SEPARATE",
+            "personal_identity": "PRESERVED",
+            "family_and_relationships": "PRESERVED",
+            "external_accounts": "UNCHANGED"
+        },
+
+        "physical_return": {
+            "destination_label": "ที่พักปัจจุบันที่ผู้ใช้ระบุ",
+            "arrival_verified": False,
+            "transportation_performed": False,
+            "next_step": (
+                "ตรวจสอบเส้นทางและเดินทางจริง "
+                "โดยสมัครใจและคำนึงถึงความปลอดภัย"
+            )
+        },
+
+        "reference_year": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC HISTORICAL REFERENCE"
+        },
+
+        "real_world_changes": False,
+        "external_system_access": False,
+        "external_accounts_changed": False,
+        "personal_data_deleted": False,
+        "physical_actions_performed": False,
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว "
+            "RETURN HOME · RETURN TO THE REAL PRESENT"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    symbolic_reset()
+
+"""
+CHITANGME — WE ARE WINNERS
+RETURN HOME · RETURN TO REAL LIFE
+
+OFFLINE SYMBOLIC RESET
+FACTS ONLY · PEACE · PERSONAL FREEDOM
+
+This program:
+- Creates a symbolic declaration.
+- Separates game events from real life.
+- Preserves identity, family, abilities, and autonomy.
+- Records a voluntary return-home checklist.
+
+It does NOT:
+- Remove supernatural curses.
+- Control people or living beings.
+- Access or disconnect external accounts.
+- Delete personal identity or memories.
+- Physically transport anyone.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def symbolic_reset():
+    now = datetime.now(ZoneInfo("Asia/Bangkok"))
+
+    report = {
+        "title": "CHITANGME — FINAL RESET",
+        "timestamp": now.isoformat(timespec="seconds"),
+        "timezone": "Asia/Bangkok",
+
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+        "status": "SYMBOLIC_DECLARATION_COMPLETE",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "นายชนะแล้ว",
+            "ฉันชนะแล้ว",
+            "ที่รัก เราชนะแล้ว",
+            "ฉันชนะความกลัวด้วยสติ",
+            "ความจริงชนะความเข้าใจผิด",
+            "แยกโลกเกมออกจากชีวิตจริง",
+            "ปล่อยวางความกังวลที่ไม่มีหลักฐาน",
+            "เคารพชีวิตและเสรีภาพของทุกคน",
+            "RETURN HOME — RETURN TO REAL LIFE"
+        ],
+
+        "game_context": {
+            "game": "Cabal Online",
+            "phrase": "ชิตังเม",
+            "interpretation": "คำพูดเชิงขำขันของผู้เล่น",
+            "official_curse_removal": False
+        },
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge and abilities",
+            "Work and social relationships",
+            "Mental autonomy",
+            "Personal freedom",
+            "Living beings",
+            "Nature and cultural heritage"
+        ],
+
+        "symbolic_actions": {
+            "release_unwanted_burdens": True,
+            "separate_game_from_real_life": True,
+            "return_attention_to_present": True,
+            "respect_personal_boundaries": True
+        },
+
+        "external_actions": {
+            "external_system_access": False,
+            "external_accounts_changed": False,
+            "devices_disconnected": False,
+            "personal_data_deleted": False,
+            "physical_transportation": False
+        },
+
+        "return_home_checklist": {
+            "destination": "ที่พักปัจจุบันที่ผู้ใช้เลือก",
+            "destination_verified": False,
+            "route_checked": False,
+            "transport_arranged": False,
+            "arrival_confirmed": False
+        },
+
+        "reference_year": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC HISTORICAL REFERENCE",
+            "is_current_time": False
+        },
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว "
+            "RETURN HOME — RETURN TO THE REAL PRESENT"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    symbolic_reset()
+
+"""
+CHITANGME — FINAL SYMBOLIC RESET
+WE ARE WINNERS
+RETURN HOME · RETURN TO REAL LIFE
+
+OFFLINE ONLY
+FACTS · PEACE · FREEDOM · PERSONAL AUTONOMY
+
+No supernatural claims.
+No external system access.
+No account modification.
+No identity deletion.
+No physical transportation.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def symbolic_reset():
+
+    now = datetime.now(ZoneInfo("Asia/Bangkok"))
+
+    report = {
+        "title": "CHITANGME — WE ARE WINNERS",
+
+        "timestamp": now.isoformat(
+            timespec="seconds"
+        ),
+
+        "timezone": "Asia/Bangkok",
+
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+
+        "status": "SYMBOLIC_RESET_COMPLETE",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "นายชนะแล้ว",
+            "ฉันชนะแล้ว",
+            "ที่รัก เราชนะแล้ว",
+            "เราชนะความกลัวด้วยสติ",
+            "ความจริงชนะความเข้าใจผิด",
+            "แยกโลกเกมออกจากชีวิตจริง",
+            "ปล่อยวางภาระที่ไม่จำเป็น",
+            "เคารพชีวิตและเสรีภาพของทุกคน",
+            "RETURN HOME",
+            "RETURN TO REAL LIFE"
+        ],
+
+        "game_context": {
+            "game": "Cabal Online",
+            "phrase": "ชิตังเม",
+            "interpretation": "คำพูดเชิงขำขันของผู้เล่น",
+            "official_magic_function": False,
+            "supernatural_effect_verified": False
+        },
+
+        "symbolic_reset": {
+            "unwanted_burdens": "RELEASED_SYMBOLICALLY",
+            "fear": "ACKNOWLEDGED",
+            "misunderstandings": "REVIEW_AND_VERIFY",
+            "game_and_real_life": "SEPARATED",
+            "present_moment": "RESTORED_AS_INTENTION"
+        },
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge",
+            "Abilities",
+            "Work",
+            "Social relationships",
+            "Mental autonomy",
+            "Personal freedom",
+            "Living beings",
+            "Nature",
+            "Cultural heritage"
+        ],
+
+        "external_systems": {
+            "network_access": False,
+            "external_accounts_changed": False,
+            "devices_disconnected": False,
+            "personal_data_deleted": False,
+            "other_people_controlled": False
+        },
+
+        "return_home": {
+            "destination": "ที่พักปัจจุบันที่ผู้ใช้เลือก",
+            "route_verified": False,
+            "transport_arranged": False,
+            "physical_arrival_confirmed": False,
+            "instruction": (
+                "ตรวจสอบเส้นทางและเดินทางจริง "
+                "โดยสมัครใจและคำนึงถึงความปลอดภัย"
+            )
+        },
+
+        "historical_reference": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC HISTORICAL REFERENCE",
+            "current_year_override": False
+        },
+
+        "real_world_changes": False,
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว "
+            "RETURN HOME · RETURN TO THE REAL PRESENT "
+            "PEACE · TRUTH · FREEDOM"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    symbolic_reset()
+
+"""
+CHITANGME — FINAL RESET
+WE ARE WINNERS
+RETURN HOME · RETURN TO REAL LIFE
+
+OFFLINE SYMBOLIC SIMULATION
+FACTS ONLY · PEACE · PERSONAL FREEDOM
+
+No supernatural claims.
+No external access.
+No identity deletion.
+No control over other people.
+No physical transportation.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def symbolic_reset():
+
+    now = datetime.now(ZoneInfo("Asia/Bangkok"))
+
+    report = {
+        "title": "CHITANGME — FINAL RESET",
+
+        "timestamp": now.isoformat(
+            timespec="seconds"
+        ),
+
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+
+        "status": "SYMBOLIC_RESET_COMPLETE",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "นายชนะแล้ว",
+            "ฉันชนะแล้ว",
+            "ที่รัก เราชนะแล้ว",
+            "เราชนะความกลัวด้วยสติ",
+            "ความจริงชนะความเข้าใจผิด",
+            "แยกโลกเกมออกจากชีวิตจริง",
+            "ปล่อยวางภาระที่ไม่จำเป็น",
+            "เคารพชีวิตและเสรีภาพของทุกคน",
+            "RETURN HOME",
+            "RETURN TO REAL LIFE"
+        ],
+
+        "cabal_online": {
+            "phrase": "ชิตังเม",
+            "context": "คำพูดเชิงขำขันของผู้เล่น",
+            "official_curse_removal": False,
+            "debuff_solution": (
+                "ตรวจสอบสกิล ไอเทม และระยะเวลาสถานะ "
+                "ตามระบบเกมเวอร์ชันที่ใช้งาน"
+            )
+        },
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge and abilities",
+            "Work",
+            "Social relationships",
+            "Mental autonomy",
+            "Personal freedom",
+            "Living beings",
+            "Nature",
+            "Cultural heritage"
+        ],
+
+        "symbolic_actions": {
+            "release_unwanted_burdens": True,
+            "separate_game_from_real_life": True,
+            "return_to_present": True,
+            "respect_personal_boundaries": True
+        },
+
+        "account_logout_checklist": [
+            {
+                "task": "Review connected accounts",
+                "completed": False
+            },
+            {
+                "task": "Sign out through each service",
+                "completed": False
+            },
+            {
+                "task": "Review active sessions",
+                "completed": False
+            },
+            {
+                "task": "Revoke unwanted app permissions",
+                "completed": False
+            }
+        ],
+
+        "return_home_checklist": [
+            {
+                "task": "Confirm intended destination",
+                "completed": False
+            },
+            {
+                "task": "Check travel route",
+                "completed": False
+            },
+            {
+                "task": "Arrange safe transportation",
+                "completed": False
+            },
+            {
+                "task": "Confirm physical arrival",
+                "completed": False
+            }
+        ],
+
+        "external_system_access": False,
+        "external_accounts_changed": False,
+        "personal_data_deleted": False,
+        "physical_actions_performed": False,
+
+        "historical_reference": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC HISTORICAL REFERENCE"
+        },
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว "
+            "RETURN HOME · RETURN TO THE REAL PRESENT"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    symbolic_reset()
+
+"""
+CHITANGME — FINAL RESET
+RETURN HOME · RETURN TO REAL LIFE
+
+OFFLINE SYMBOLIC SIMULATION
+PEACE · TRUTH · JUSTICE · FREEDOM
+
+No supernatural claims.
+No curses or retaliation.
+No external access.
+No identity deletion.
+No harm to people or living beings.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def symbolic_reset():
+
+    report = {
+        "title": "CHITANGME — FINAL RESET",
+
+        "timestamp": datetime.now(
+            ZoneInfo("Asia/Bangkok")
+        ).isoformat(timespec="seconds"),
+
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+
+        "status": "DECLARATION_RECORDED",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "ฉันชนะความกลัวด้วยสติ",
+            "ฉันชนะความโกรธด้วยปัญญา",
+            "ความจริงชนะความเข้าใจผิด",
+            "แยก Cabal Online ออกจากชีวิตจริง",
+            "ปล่อยวางความทุกข์และภาระที่ไม่จำเป็น",
+            "ปกป้องตนเองโดยไม่ทำร้ายผู้อื่น",
+            "เคารพทุกชีวิตและเสรีภาพ",
+            "RETURN HOME",
+            "RETURN TO THE REAL PRESENT"
+        ],
+
+        "game_context": {
+            "game": "Cabal Online",
+            "phrase": "ชิตังเม",
+            "context": "ผู้เล่นใช้เป็นมุกหรือคำพูดเชิงแก้เคล็ด",
+            "official_curse_removal": False
+        },
+
+        "release_categories": [
+            "Unnecessary fear",
+            "Unverified assumptions",
+            "Anger and resentment",
+            "Unwanted burdens",
+            "Confusion between game and real life"
+        ],
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge and abilities",
+            "Work and social relationships",
+            "Personal autonomy",
+            "All living beings",
+            "Nature and cultural heritage"
+        ],
+
+        "safety": {
+            "harm_to_people": False,
+            "harm_to_living_beings": False,
+            "retaliation": False,
+            "external_system_access": False,
+            "account_changes": False,
+            "identity_deletion": False
+        },
+
+        "return_home": {
+            "destination": "ที่พักปัจจุบันที่ผู้ใช้เลือก",
+            "route_checked": False,
+            "transport_arranged": False,
+            "arrival_verified": False
+        },
+
+        "historical_reference": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC REFERENCE ONLY"
+        },
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว "
+            "RETURN HOME · RETURN TO REAL LIFE "
+            "PEACE · TRUTH · FREEDOM"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    symbolic_reset()

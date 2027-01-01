@@ -1,0 +1,148 @@
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+def final_reset():
+    report = {
+        "title": "CHITANGME — FINAL RESET",
+        "timestamp": datetime.now(
+            ZoneInfo("Asia/Bangkok")
+        ).isoformat(timespec="seconds"),
+        "mode": "OFFLINE SYMBOLIC DECLARATION",
+        "status": "DECLARATION_RECORDED",
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "ปล่อยวางความกลัวและความโกรธ",
+            "แยกเกมออกจากชีวิตจริง",
+            "รักษาตัวตนและความสามารถ",
+            "เคารพครอบครัวและเสรีภาพ",
+            "ไม่แก้แค้นและไม่ทำร้ายใคร",
+            "ตรวจสอบข้อเท็จจริง",
+            "RETURN HOME",
+            "RETURN TO THE REAL PRESENT"
+        ],
+        "safety": {
+            "external_system_access": False,
+            "account_changes": False,
+            "identity_deletion": False,
+            "personal_files_deleted": False,
+            "harm_to_people": False,
+            "harm_to_living_beings": False,
+            "physical_actions_performed": False
+        },
+        "historical_reference": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC REFERENCE ONLY"
+        },
+        "return_home": {
+            "travel_performed": False,
+            "arrival_verified": False
+        }
+    }
+
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    return report
+
+if __name__ == "__main__":
+    final_reset()
+
+"""
+CHITANGME — FINAL RESET
+RETURN HOME · RETURN TO THE REAL PRESENT
+
+OFFLINE SYMBOLIC SIMULATION
+PEACE · TRUTH · FREEDOM
+
+No external access.
+No account changes.
+No identity deletion.
+No harm to people or living beings.
+"""
+
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import json
+
+
+def final_reset():
+    report = {
+        "title": "CHITANGME — FINAL RESET",
+        "timestamp": datetime.now(
+            ZoneInfo("Asia/Bangkok")
+        ).isoformat(timespec="seconds"),
+
+        "mode": "OFFLINE SYMBOLIC SIMULATION",
+        "status": "DECLARATION_RECORDED",
+
+        "declaration": [
+            "ชิตังเม — เราชนะแล้ว",
+            "ฉันชนะความกลัวด้วยสติ",
+            "ฉันชนะความโกรธด้วยปัญญา",
+            "แยกโลกเกมออกจากชีวิตจริง",
+            "ปล่อยวางความกังวลที่ไม่มีหลักฐาน",
+            "เคารพตัวตนและเสรีภาพของทุกคน",
+            "ปกป้องชีวิต ครอบครัว และธรรมชาติ",
+            "RETURN HOME",
+            "RETURN TO THE REAL PRESENT"
+        ],
+
+        "game_context": {
+            "game": "Cabal Online",
+            "phrase": "ชิตังเม",
+            "official_curse_removal": False
+        },
+
+        "protected": [
+            "Personal identity",
+            "Family",
+            "Knowledge and abilities",
+            "Work and social relationships",
+            "Personal autonomy",
+            "All living beings",
+            "Nature and cultural heritage"
+        ],
+
+        "safety": {
+            "external_system_access": False,
+            "account_changes": False,
+            "identity_deleted": False,
+            "personal_files_deleted": False,
+            "physical_actions_performed": False,
+            "harm_to_people": False,
+            "harm_to_living_beings": False
+        },
+
+        "historical_reference": {
+            "BE": 2546,
+            "AD": 2003,
+            "type": "SYMBOLIC HISTORICAL REFERENCE"
+        },
+
+        "return_home": {
+            "travel_performed": False,
+            "arrival_verified": False,
+            "note": (
+                "This program cannot perform "
+                "physical travel."
+            )
+        },
+
+        "final_message": (
+            "ชิตังเม — เราชนะแล้ว\n"
+            "RETURN HOME · RETURN TO REAL LIFE\n"
+            "PEACE · TRUTH · FREEDOM"
+        )
+    }
+
+    print(json.dumps(
+        report,
+        ensure_ascii=False,
+        indent=2
+    ))
+
+    return report
+
+
+if __name__ == "__main__":
+    final_reset()
